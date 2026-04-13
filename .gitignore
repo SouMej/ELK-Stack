@@ -1,0 +1,9 @@
+# logs
+*.log
+
+# OS files
+.DS_Store
+
+# temporary docker data
+data/
+logs/
